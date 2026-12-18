@@ -1,0 +1,14 @@
+[plugin]
+name = "Email"
+version = "0.1"
+author = "Ash"
+
+category = "input"
+capability = "email"
+
+entry_point = "plugin.py"
+
+input_type = "none"
+output_type = "email"
+
+engine_version = ">=0.1"
