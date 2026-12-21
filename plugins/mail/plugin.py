@@ -1,4 +1,5 @@
 import base64
+from datetime import datetime, timedelta, timedelta, timezone, timezone
 from pathlib import Path
 
 import requests
@@ -14,14 +15,16 @@ class EmailPlugin:
     """Input plugin: fetch emails via Microsoft Graph and save matching attachments."""
 
     def __init__(self, config):
-        # __init__ only stores config and sets empty state. No network calls here.
         self.config = config
 
-        self.mailbox = config.get("mailbox", "inbox")           # Outlook folder
+        self.mailbox = config.get("mailbox", "inbox")
         self.download_dir = Path(config.get("download_dir", "./downloads"))
         self.extensions = [e.lower() for e in config.get("extensions", [".csv"])]
         self.max_messages = config.get("max_messages", 10)
+        self.days_back = config.get("days_back", 30)   # <-- add this line here
 
+        self.session = None
+        self.saved_files = []
         self.session = None
         self.saved_files = []
 
@@ -39,15 +42,20 @@ class EmailPlugin:
         self.session.headers.update({"Authorization": f"Bearer {token}"})
 
     def _get_messages(self):
-        """Return recent messages in the mailbox that have attachments."""
+        """Return messages with attachments from the last N days, newest first."""
+        cutoff = datetime.now(timezone.utc) - timedelta(days=self.days_back)
+        cutoff_str = cutoff.strftime("%Y-%m-%dT%H:%M:%SZ")
+
         url = f"{GRAPH}/me/mailFolders/{self.mailbox}/messages"
         params = {
-            "$filter": "hasAttachments eq true",
-            "$top": self.max_messages,
-            "$select": "id,subject,from,receivedDateTime",
-        }
+             # receivedDateTime must come first in the filter because it's also in $orderby
+             "$filter": f"receivedDateTime ge {cutoff_str} and hasAttachments eq true",
+             "$orderby": "receivedDateTime desc",
+             "$top": self.max_messages,
+             "$select": "id,subject,from,receivedDateTime",
+         }
         response = self.session.get(url, params=params, timeout=30)
-        response.raise_for_status()  # a 401/403 raises here instead of failing silently
+        response.raise_for_status()
         return response.json().get("value", [])
 
     def _get_attachments(self, message_id):

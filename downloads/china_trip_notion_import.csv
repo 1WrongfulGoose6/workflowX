@@ -1,0 +1,73 @@
+﻿type,name,city,categories,estimated cost (AUD),priority
+location,Forbidden City,Beijing,"history, culture, architecture, photography",10,High
+location,Great Wall of China – Mutianyu,Beijing,"landscape, history, nature, photography",25,High
+location,Tiananmen Square,Beijing,"history, urban, photography",0,High
+location,Temple of Heaven,Beijing,"history, culture, architecture, landscape",10,High
+location,Summer Palace,Beijing,"history, landscape, nature, photography",15,High
+location,Jingshan Park,Beijing,"landscape, nature, photography, urban",2,High
+location,Wangfujing Street,Beijing,"urban, food, shopping, nightlife",0,Medium
+location,Nanluoguxiang,Beijing,"history, food, shopping, photography",0,Medium
+location,798 Art District,Beijing,"urban, culture, art, photography",0,Medium
+location,Beijing Olympic Park,Beijing,"urban, architecture, photography",0,Medium
+location,Chengdu Research Base of Giant Panda Breeding,Chengdu,"nature, animals, photography",15,High
+location,Jinli Ancient Street,Chengdu,"history, food, shopping, photography",0,High
+location,Kuanzhai Alley,Chengdu,"history, food, shopping, architecture",0,High
+location,Wuhou Shrine,Chengdu,"history, culture, architecture",10,Medium
+location,People's Park,Chengdu,"nature, culture, food, urban",0,High
+location,Wenshu Monastery,Chengdu,"history, culture, religious, architecture",0,Medium
+location,Taikoo Li,Chengdu,"urban, shopping, food, architecture",0,Medium
+location,Du Fu Thatched Cottage,Chengdu,"history, culture, landscape",10,Medium
+location,Leshan Giant Buddha,Chengdu,"history, culture, landscape, photography",20,High
+location,Hongyadong,Chongqing,"urban, architecture, food, photography, nightlife",0,High
+location,Liziba Station,Chongqing,"urban, technology, photography",0,High
+location,Jiefangbei,Chongqing,"urban, shopping, food, nightlife",0,High
+location,Raffles City Chongqing,Chongqing,"urban, architecture, shopping, photography",0,Medium
+activity,Yangtze River Cableway,Chongqing,"landscape, urban, photography",5,High
+location,Eling Park,Chongqing,"landscape, nature, photography",0,Medium
+location,Ciqikou Ancient Town,Chongqing,"history, culture, food, shopping",0,High
+location,Chaotianmen Square,Chongqing,"landscape, urban, photography",0,High
+location,Chongqing Three Gorges Museum,Chongqing,"history, culture",0,Medium
+location,Dazu Rock Carvings,Chongqing,"history, culture, religious, landscape",20,Medium
+location,Tianluokeng Tulou Cluster,Zhangzhou,"history, culture, architecture, landscape, photography",15,High
+location,Yunshuiyao Ancient Town,Zhangzhou,"history, culture, landscape, nature, photography",15,High
+location,Hegui Building,Zhangzhou,"history, culture, architecture",5,Medium
+location,Huaiyuan Building,Zhangzhou,"history, culture, architecture, photography",5,Medium
+location,Dongshan Island,Zhangzhou,"landscape, nature, beach, photography",0,High
+location,Sufeng Mountain Ring Road,Zhangzhou,"landscape, nature, photography",0,Medium
+location,Volcano Island Geological Park,Zhangzhou,"landscape, nature, photography",20,Medium
+location,Zhangzhou Ancient City,Zhangzhou,"history, culture, food, shopping",0,Medium
+location,Ping An Finance Centre,Shenzhen,"urban, architecture, photography",25,High
+location,Window of the World,Shenzhen,"urban, culture, photography, theme park",40,Low
+location,Huaqiangbei Electronics Market,Shenzhen,"technology, shopping, urban",0,High
+location,OCT Loft Creative Culture Park,Shenzhen,"urban, culture, art, food, photography",0,Medium
+location,Nantou Ancient City,Shenzhen,"history, culture, architecture, food",0,Medium
+location,Dafen Oil Painting Village,Shenzhen,"culture, art, shopping, photography",0,Medium
+location,Lianhuashan Park,Shenzhen,"landscape, nature, photography, urban",0,High
+location,Dameisha Beach,Shenzhen,"landscape, nature, beach",0,Medium
+location,Shenzhen Talent Park,Shenzhen,"landscape, urban, photography",0,High
+location,COCO Park,Shenzhen,"shopping, food, nightlife, urban",0,Low
+location,Victoria Peak,Hong Kong,"landscape, urban, photography",0,High
+location,Victoria Harbour,Hong Kong,"landscape, urban, photography",0,High
+location,Tsim Sha Tsui Promenade,Hong Kong,"landscape, urban, photography",0,High
+location,Avenue of Stars,Hong Kong,"culture, urban, photography",0,Medium
+location,Tian Tan Buddha,Hong Kong,"history, culture, religious, landscape",0,High
+activity,Ngong Ping 360 Cable Car,Hong Kong,"landscape, nature, photography",30,Medium
+location,Mong Kok,Hong Kong,"urban, food, shopping, photography, nightlife",0,High
+location,Temple Street Night Market,Hong Kong,"food, shopping, urban, nightlife",0,Medium
+location,Tai Kwun,Hong Kong,"history, culture, architecture, art",0,Medium
+location,Choi Hung Estate,Hong Kong,"urban, architecture, photography",0,Medium
+location,The Bund,Shanghai,"urban, architecture, landscape, photography",0,High
+location,Yu Garden,Shanghai,"history, culture, architecture, landscape",10,High
+location,Oriental Pearl Tower,Shanghai,"urban, architecture, photography",35,Medium
+location,Shanghai Tower Observation Deck,Shanghai,"urban, architecture, photography",35,High
+location,Nanjing Road,Shanghai,"urban, shopping, food, nightlife",0,High
+activity,Shanghai Disneyland,Shanghai,"theme park, entertainment, shopping",100,Low
+location,Tianzifang,Shanghai,"culture, shopping, food, photography",0,Medium
+location,Zhujiajiao Ancient Water Town,Shanghai,"history, culture, landscape, photography",0,High
+location,Wukang Road,Shanghai,"architecture, urban, photography, food",0,High
+location,Shanghai Museum,Shanghai,"history, culture, art",0,Medium
+location,Former French Concession,Shanghai,"architecture, urban, food, photography",0,High
+location,Xintiandi,Shanghai,"architecture, food, shopping, nightlife",0,Medium
+location,Jing'an Temple,Shanghai,"history, culture, religious, architecture",10,Medium
+location,M50 Creative Park,Shanghai,"art, culture, urban, photography",0,Low
+location,Lujiazui Skywalk,Shanghai,"urban, architecture, photography",0,High
