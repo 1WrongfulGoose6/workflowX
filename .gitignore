@@ -1,3 +1,8 @@
-venv
-downloads
+venv/
+__pycache__/
+*.pyc
+downloads/
+data/
+logs/
 .env
+*.bin
