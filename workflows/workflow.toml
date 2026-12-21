@@ -1,0 +1,15 @@
+[Workflow]
+name = "Email-CSV-Download"
+
+[[steps]]
+plugin = "mail"
+mailbox = "inbox"
+download_dir = "./downloads"
+extensions = [".csv"]
+days_back = 30
+max_messages = 5
+
+# [[steps]]
+# plugin = "csv_processor"
+# delimiter = ","
+
