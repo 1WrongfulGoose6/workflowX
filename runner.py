@@ -6,20 +6,10 @@ REGISTRY = {
     "mail": EmailPlugin,
 }
 def load_workflow(config_path: str):
-    
-    try:
-        with open(config_path, "rb") as f:
-            data = tomllib.load(f)
-    except Exception as e:
-        print(f"Error loading workflow configuration: {e}")
-        return
+    with open(config_path, "rb") as f:
+        data = tomllib.load(f)
+    return data["steps"]
 
-    try:
-        print(data["Workflow"])
-        return data["steps"]
-    except KeyError:
-        print("No steps found in the workflow configuration.")
-        return
 
 def run_workflow(steps):
     data = None
